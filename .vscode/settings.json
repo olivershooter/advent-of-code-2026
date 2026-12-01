@@ -1,0 +1,7 @@
+{
+  "[kotlin]": {
+    "editor.defaultFormatter": "fwcd.kotlin"
+  },
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": { "*": false }
+}

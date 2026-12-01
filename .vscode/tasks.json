@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run day",
+      "type": "shell",
+      "command": ".\gradlew.bat run -q --args='${input:day} ${input:part}'",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Test",
+      "type": "shell",
+      "command": ".\gradlew.bat test",
+      "group": { "kind": "test", "isDefault": true },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    { "id": "day", "type": "promptString", "description": "Day" },
+    { "id": "part", "type": "pickString", "description": "Part", "options": ["1", "2"] }
+  ]
+}

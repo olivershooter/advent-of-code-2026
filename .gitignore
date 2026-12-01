@@ -1,0 +1,7 @@
+.gradle
+build
+bin
+kls_database.db
+
+# AoC asks that puzzle inputs are not shared
+input.txt
